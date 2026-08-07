@@ -48,6 +48,7 @@ gog --readonly --account user@example.com calendar events --today --json --wrap-
 | `raw` | Dump raw Google Calendar API response as JSON (Events.Get; lossless; for scripting and LLM consumption) |
 | `respond` | Respond to an event invitation |
 | `search` | Search events |
+| `share` | Share a calendar with a user |
 | `subscribe` | Add a calendar to your calendar list |
 | `team` | Show events for Workspace group members (service account, direct token, or ADC) |
 | `time` | Show server time |

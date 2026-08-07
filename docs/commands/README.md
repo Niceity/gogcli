@@ -2,7 +2,7 @@
 
 Every `gog` command has a generated docs page. The source of truth is the live CLI schema; run `make docs-commands` after changing command names, flags, help text, aliases, or arguments.
 
-Generated pages: 709.
+Generated pages: 710.
 
 ## Top-level Commands
 
@@ -156,6 +156,7 @@ Generated pages: 709.
     - [gog calendar raw](gog-calendar-raw.md) - Dump raw Google Calendar API response as JSON (Events.Get; lossless; for scripting and LLM consumption)
     - [gog calendar respond](gog-calendar-respond.md) - Respond to an event invitation
     - [gog calendar search](gog-calendar-search.md) - Search events
+    - [gog calendar share](gog-calendar-share.md) - Share a calendar with a user
     - [gog calendar subscribe](gog-calendar-subscribe.md) - Add a calendar to your calendar list
     - [gog calendar team](gog-calendar-team.md) - Show events for Workspace group members (service account, direct token, or ADC)
     - [gog calendar time](gog-calendar-time.md) - Show server time
